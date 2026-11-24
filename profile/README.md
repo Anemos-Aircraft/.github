@@ -1,8 +1,8 @@
 # Anemos Aircraft
 
-Students from Selçuk University, Konya, Türkiye. We are designing, building and flight-testing ANY1, an electric VTOL drone that takes off like a multicopter and cruises like an airplane.
+Anemos Aircraft is an aircraft company. We are designing, building and flight-testing ANY1, an electric VTOL drone that takes off like a multicopter and cruises like an airplane.
 
-Студенческий проект Selçuk Üniversitesi: проектируем, строим и испытываем беспилотник с вертикальным взлётом ANY1.
+Авиастроительная компания: проектируем, строим и испытываем беспилотник с вертикальным взлетом ANY1.
 
 ## ANY1
 
