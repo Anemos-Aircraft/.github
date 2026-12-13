@@ -2,8 +2,6 @@
 
 **Anemos Aircraft** is a student aircraft design team at Selçuk University in Konya, Türkiye. We design, build, and flight-test **ANY1**, an electric fixed-wing tilt-tricopter VTOL UAV that takes off vertically without a runway and cruises on its wing.
 
-Студенческая авиаконструкторская команда Сельчукского университета (Конья, Турция): проектируем, строим и испытываем электрический конвертоплан вертикального взлёта **ANY1**.
-
 ## ANY1 — Key Specifications (G0 Design Freeze)
 
 | Parameter | Value |
@@ -35,7 +33,7 @@ We are looking for teammates and partners: [anemosaircraft.com](https://anemosai
 
 ## Public Repositories
 
-- [`anemos-aircraft-public`](https://github.com/Anemos-Aircraft/anemos-aircraft-public) — ANY1 tilt-tricopter VTOL UAV overview and technical specifications.
+- [`anemos-aircraft-any1-public`](https://github.com/Anemos-Aircraft/anemos-aircraft-any1-public) — ANY1 tilt-tricopter VTOL UAV overview and technical specifications.
 - [`brand-public`](https://github.com/Anemos-Aircraft/brand-public) — Public brand kit (brandbook, logos, colors, fonts, wallpapers) and press kit.
 
 **Website:** [anemosaircraft.com](https://anemosaircraft.com)
