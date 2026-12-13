@@ -23,11 +23,11 @@
 
 | Area | What we do |
 |---|---|
-| Structures | CAD, composite airframe, tilt mechanism, fixed tricycle landing gear |
+| Structures & Flight Test | CAD, composite airframe, tilt mechanism, fixed tricycle landing gear, ground & flight tests |
 | Aerodynamics and Strength | AVL, VSPAERO, loads, Ansys, flutter, composite layups |
-| Avionics and Software | Power distribution, CAN bus, ArduPilot, SITL, onboard mission computer, hotspot detection, LoRa |
-| Pilot and Flight Test | Propulsion & mechanism test rigs, ground and flight tests, safety |
-| Manufacturing | Tooling, composite layup, assembly, repairs |
+| Avionics | Electrical power distribution, KiCad PCBs, wiring harnesses, CAN bus, radio and LoRa links |
+| Software | ArduPilot, SITL, onboard mission computer, thermal hotspot detection, ground station |
+| Brand & SMM | Website, brand identity, social media, public communications |
 
 We are looking for teammates and partners: [anemosaircraft.com](https://anemosaircraft.com) · [team@anemosaircraft.com](mailto:team@anemosaircraft.com)
 
