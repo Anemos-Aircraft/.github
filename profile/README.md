@@ -34,6 +34,7 @@ We are looking for teammates and partners: [anemosaircraft.com](https://anemosai
 ## Public Repositories
 
 - [`anemos-aircraft-any1-public`](https://github.com/Anemos-Aircraft/anemos-aircraft-any1-public) — ANY1 tilt-tricopter VTOL UAV overview and technical specifications.
+- [`anemosworks`](https://github.com/Anemos-Aircraft/anemosworks) — AnemosWorks: AI CAD automation engine & MCP server for SOLIDWORKS and Autodesk Fusion (docs, validation and releases).
 - [`brand-public`](https://github.com/Anemos-Aircraft/brand-public) — Public brand kit (brandbook, logos, colors, fonts, wallpapers) and press kit.
 
 **Website:** [anemosaircraft.com](https://anemosaircraft.com)
